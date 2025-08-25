@@ -1,0 +1,425 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+    max-width: 100%;
+    display: block;
+    font-family:Helvetica, Arial, Helvetica, sans-serif, serif ;
+}
+
+.wrapper{
+    width:100%;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+nav{
+    position: absolute;
+    margin-top: 100px;
+    margin-left:1250px;
+    padding:25px;
+    font-family: Mulish, Helvetica, Arial, sans-serif, serif;
+    font-weight:600;
+    z-index: 1;
+
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    font-size: 14px;
+    padding:10px;
+}
+nav a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+    color:#cda5cd;
+    text-transform: uppercase;
+  
+}
+
+.cover{
+    width: 100%;
+    height: 1152px;
+    background-image: url("./../img/mother-with-her-baby-daughter-practice-yoga-home-2-scaled.jpg");
+    background-size:cover;
+    background-position: center;
+    position: relative;
+
+}
+
+
+.cover_text{
+    position: absolute;
+    font-weight: 500;
+    font-size:28px;
+    text-align: center;
+    text-decoration: none;
+    margin-top:450px;
+    margin-left: 150px;
+    line-height: 1.5em;
+    color:#cccccc;
+    text-shadow:0px  0px 10px rgba(0, 0, 0, 0.5);
+
+}
+.cover_link{
+    display: absolute;
+}
+
+.cover p{
+    color: white;
+
+}
+.program{
+    display: inline-block;
+    font-family: Open Sans,Helvetica, Arial, Sans-Serif, serif;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 56px;
+    background-color: #ee63e8;
+    padding-top:5px;
+    padding-left: 30px;
+    padding-bottom:5px;
+    padding-right: 30px;
+    text-align: center;
+    justify-content: center;
+    text-transform: uppercase;
+
+ }
+.program a{
+    text-decoration: none;
+    color:white;
+}
+
+.blog a{
+    text-decoration: none;
+    color:white;
+}
+
+.blog{
+    display: inline-block;
+    background-color: transparent;
+    padding:10px;
+    font-family: Open Sans, Helvetica, Arial, Sans-Serif, serif;
+    color:white;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: solid;
+    border-color: white;
+    border-radius: 56px;
+    padding-top:15px;
+    padding-right:30px;
+    padding-bottom:15px;
+    padding-left: 30px;
+}
+.about{
+    display: flex;
+    position: relative;
+    padding:48px;
+}
+
+h2{
+    text-decoration: underline;
+    text-underline-offset: 16px; 
+    text-decoration-color: #ce1cca;
+    font-size: 48px;
+    text-align: center;
+}
+
+.about__text{
+    display: inline-block;
+    position: relative;
+    width: 50%;
+    font-family:Open Sans, Helvetica, Arial, Sans-Serif, serif ;
+    font-size:21px;
+    line-height: 1.5em;
+    margin-top:50px;
+    margin-left:250px;
+    margin-right:150px ;
+    padding-top:100px;
+    padding-bottom:100px;
+}
+.about__img{
+    display: inline-block;
+    position: relative;
+    width: 50%;
+    margin-right:250px;
+    text-align: left;
+    opacity: 0.53;
+
+}
+.about ul{
+    display: block;
+    list-style-type: disc;
+    margin-left:24px;
+    font-size: 18px;
+}
+.more__button{
+    display: inline-block;
+    padding-top:20px;
+    padding-right:40px;
+    padding-bottom:20px;
+    padding-left:40px;
+    margin-top:24px;
+    background-color: #ee63e8;
+    justify-content: center;
+}
+.more__button a{
+    text-decoration: none;
+    color:white;
+    text-transform: uppercase;
+    font-size:16px;
+}
+.programi__vjezbanja{
+    width: auto;
+    margin:auto;
+    text-align: center;
+    padding:48px;
+}
+
+.programi__vjezbanja p{
+    padding:24px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+.programi__grid{
+    display: flex;
+    margin: auto;
+    justify-content: center; 
+    flex-wrap: wrap;
+    gap: 80px;
+}
+
+.programi__grid img{
+    width:500px;
+    padding:15px;
+
+}
+.programi__grid p{
+    font-family:Open Sans, Helvetica, Arial, Sans-Serif, serif ;
+    width:500px;
+    margin:auto;
+    text-align: center;
+    font-weight: 300;
+    font-size:16px;
+    line-height: 1.6;
+    padding:24px;
+    color: #11161e;
+
+}
+.programi__grid a{
+    color: #ce1cca;
+}
+h3{
+    text-align: center;
+    padding:14px;
+}
+.grid__after {
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f6f7;
+}
+.grid__img {
+    flex-basis: 50%;
+}
+
+
+.grid__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin:0;
+}
+
+.grid__text {
+    flex-basis:50%;
+    padding:48px;
+
+}
+
+.grid__text h2 {
+    text-align: center;
+}
+.grid__text p {
+    font-size:16px;
+    margin-top:32px;
+    margin-left:16px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.grid__text ul {
+    padding-left: 64px;
+    font-size:14px;
+    margin-top:16px;
+    margin-left:16px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+.grid__after a{
+    color:#ce1cca;
+}
+
+.vaznost__vjezbanja{
+
+    text-align: center;
+    padding: 20px;
+    max-width: 1200px;
+    width:100%;
+    margin: auto;
+
+}
+.vaznost__vjezbanja__block{    
+    display: flex;
+    flex-wrap: wrap;
+    gap:100px;
+    align-items: center;
+    margin: auto;
+ 
+}
+.vaznost__vjezbanja_block_text{
+    margin-top:64px;
+
+}
+.vaznost__vjezbanja__block__img {
+    max-width: 300px;
+    margin-top:48px;
+    font-size:16px;
+    line-height: 1.4;
+    font-weight: 300;
+    margin-bottom:48px;
+    }
+.bolja__verzija {
+    box-sizing: border-box;
+    width:100%;
+    height:500px;
+    margin:auto;
+    background-image: url('./../img/contact-small.jpg');
+    background-size:cover;   
+    background-position: center;
+    position: relative; 
+    display: flex;
+    flex-direction: column; /* da idu jedan ispod drugog */
+    justify-content: center; /* vertikalno centriranje */
+    align-items: center; /* horizontalno centriranje */
+    text-align: center;
+}
+.bolja__verzija::before{
+
+    content: ''; /* Obavezno za pseudo-element */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* 60% prozirna crna */
+    z-index: 1; /* Postavlja sloj iznad pozadinske slike */
+}
+.bolja__verzija h2{
+    color:white;
+    position: relative;
+    padding:48px;
+    z-index: 2;
+ }
+
+ .bolja__verzija p{
+    color:white;
+    position: relative;
+    text-align: center;
+    z-index: 2;
+ }
+ .bolja__verzija__button{
+
+    text-transform: uppercase;
+    font-size: 16px;
+    padding: 12px 24px;
+    background-color: #ee63e8;
+    z-index: 3;
+    margin-top:24px;
+
+ }
+
+.bolja__verzija__button a{
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.zadovoljstvo{
+    margin:48px auto;
+    max-width:800px;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    padding: 28px;
+
+}
+.zadovoljstvo__number{
+    display: flex;
+    gap:40px;
+    justify-content: center;
+    justify-items: center;
+    width:100%;
+    padding-top: 48px;
+
+}
+.zadovoljstvo__number__text{
+    font-family: Open Sans, Helvetica, Arial, Sans-Serif, serif ;
+    font-size: 56px;
+    font-weight:400;
+    padding:24px;
+}
+h6{
+    color:#ce1cca;
+    text-transform: uppercase;
+}
+
+.zadovoljstvo__number div{
+    flex-wrap: wrap;
+
+}
+.zadovoljstvo h2{
+    margin-bottom: 48px;
+}
+.zadovoljstvo__text{
+    max-width: 800px;
+    width:100%;
+    font-weight: 400;
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.kontakt{
+    display: flex;
+    gap:40px;
+    position: relative;
+    width:100%;
+    max-width:800px;
+    justify-content: center;
+    justify-items: center;
+    margin: auto;
+}
+
+.upit p{
+    margin-top:48px;
+}
+.upit a{
+    text-decoration: none;
+    color:gray;
+}
+.forma{
+    margin-top:48px;
+}
